@@ -35,7 +35,7 @@ The workflow provisions Java 17, Android API 35 / Build Tools 35, and Gradle 8.9
 GitHub Actions runs independent simulation, browser smoke, and Android build/lint jobs. The APK job uploads the artifact before lint. Browser smoke exercises genuine player controls on a phone-sized viewport, including catching, building, tower binding and save/reload.
 
 ```sh
-node --test tests/model.test.cjs
+node --test tests/*.test.cjs
 # Optional desktop browser development:
 npm install --no-save --no-package-lock playwright@1.51.1
 npx playwright install chromium
